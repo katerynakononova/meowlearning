@@ -8,3 +8,4 @@ A playful gateway into Machine Learning — with paws-on Python, AI art, and cat
 - Code on GitHub for easy access and experimentation
 
 Made by a human. Approved by cats.
+https://katerynakononova.github.io/meowlearning/
